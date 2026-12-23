@@ -1,4 +1,4 @@
-Intern ID : CIS 1227
+Intern ID : CIS1227
 
 # Password Strength Checker
 
